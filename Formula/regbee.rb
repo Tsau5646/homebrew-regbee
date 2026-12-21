@@ -2,8 +2,8 @@ class Regbee < Formula
   desc "Modbus register explorer: GUI and command-line (TCP, RTU, RTU over TCP)"
   homepage "https://github.com/Tsau5646/Regbee"
   url "https://github.com/Tsau5646/Regbee.git",
-      tag:      "v0.2.0",
-      revision: "0ee8117d0aec20ef7b33f923e12778fc626b2fc1"
+      tag:      "v0.2.1",
+      revision: "27793e37c08bb2c82f94b7bc0f91c555af8467d0"
   license "GPL-3.0-or-later"
   head "https://github.com/Tsau5646/Regbee.git", branch: "main"
 
